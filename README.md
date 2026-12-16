@@ -1,16 +1,21 @@
-## Hi there 👋
+I'm Valentin, a developer based in Kigali. I’m exploring how web pages and databases work together, from the HTML people see to the way an application organizes its data.
 
-<!--
-**NGANUCYE-SINGIZWA-Valentin/NGANUCYE-SINGIZWA-Valentin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Selected work
 
-Here are some ideas to get you started:
+Repository
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Focus
+
+Vanguard
+
+Web development with HTML
+
+Database project
+
+Database coursework
+
+Intro to Web Development
+
+HTML practice · Fork of The Gym Rwanda’s course repository
+
+Email me · Browse all repositories

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./kigali.gif" alt="Valentin Nganucye Singizwa — Web development and databases in Kigali, Rwanda" />
+<img width="100%" src="./Imigongo-Rings.gif" alt="Valentin Nganucye Singizwa — Software Engineer in Kigali, Rwanda | Animated Imigongo landscape" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=73E6D6&center=true&vCenter=true&width=600&lines=Software+Developer;Web+Development;Database+Management" alt="Software developer" />
 
